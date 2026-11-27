@@ -18,6 +18,7 @@ title: KJ7T — Tom Salzer
 - **[Node 578493]({{ site.baseurl }}/578493)** — _578493 is a half-duplex AllScan ANH100 (Portland, Oregon)._
 - **[Node 578494]({{ site.baseurl }}/578494)** — _578494 is a converted Evolve laptop with Cockpit, ASL3, DVSwitch with DVStick 30 (portable)._
 - **[Node 588410]({{ site.baseurl }}/588410)** — _588410 is a fanless Celeron mini PC running the new AllStarLink Web UI (Grapeview, Washington)._
+- **[Node 588413]({{ site.baseurl }}/588413)** — _588413 is AllStarLink 3 on an Arduino UNO Q, the ASL3 half of a side-by-side test with Ampersand-ASL (Grapeview, Washington)._
 - **[Node 588415]({{ site.baseurl }}/588415)** — _588415 is a small all-in-one node by G1LRO (Grapeview, Washington)._
 - **[Node 588416]({{ site.baseurl }}/588416)** — _588416 is where the Transcription Logger lives (Portland, Oregon)._
 - **[Node 588418]({{ site.baseurl }}/588418)** — _588418 is a full-duplex AllScan ANF101 (Grapeview, Washington)._
@@ -27,7 +28,7 @@ title: KJ7T — Tom Salzer
 
 - **Raspberry Pi** — _Many built on Pi Zero 2W, Pi 3B, Pi 4, and Pi 5 platforms, most for AllStar, some for YSF, DMR, M17._
 - **Computer Module 4** — _One AllStar node with Ampersand-ASL built on the CM4 platform._
-- **Arduino UNO Q** — _One AllStar node with Ampersand-ASL on the Arduino UNO Q platform._
+- **Arduino UNO Q** — _Two AllStar nodes on the Arduino UNO Q platform: one with Ampersand-ASL, and [588413]({{ site.baseurl }}/588413) with AllStarLink 3._
 - **Others** — _ClearNode, Kits4Hams SHARI node, Bridgecom DMR hotspot._
 
 ## Packet & Messaging
